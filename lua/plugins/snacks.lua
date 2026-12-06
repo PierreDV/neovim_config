@@ -31,6 +31,15 @@ return {
       end,
     },
     {
+      "gR",
+      function()
+        require("snacks").picker.grep_word({
+          cwd = vim.fs.root(0, ".git") or vim.fn.getcwd(),
+        })
+      end,
+      desc = "Search project for word under cursor",
+    },
+    {
       "<leader>fb",
       function()
         require("snacks").picker.buffers()

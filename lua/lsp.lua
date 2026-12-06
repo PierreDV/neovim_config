@@ -6,9 +6,6 @@ vim.api.nvim_create_autocmd("LspAttach", {
     -- See `:help vim.lsp.*` for documentation on any of the below functions
     local opts = { buffer = ev.buf, silent = true }
     -- set keybinds
-    opts.desc = "Show LSP references"
-    keymap.set("n", "gR", function() require("snacks").picker.lsp_references() end, opts)
-
     opts.desc = "Show LSP definition"
     keymap.set("n", "gd", vim.lsp.buf.definition, opts)
 
